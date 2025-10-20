@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://br8hluer5o37u"]
+
+[ext_resource type="PackedScene" uid="uid://bhugaghtfskch" path="res://scenes/video_scenes/scene_01.tscn" id="1_elqb8"]
+
+[node name="Main" type="Node2D"]
+
+[node name="Scene01" parent="." instance=ExtResource("1_elqb8")]
+
+[node name="Camera2D" type="Camera2D" parent="."]
+anchor_mode = 0

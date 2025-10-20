@@ -1,0 +1,31 @@
+[gd_scene load_steps=6 format=3 uid="uid://bhugaghtfskch"]
+
+[ext_resource type="Script" uid="uid://dqh1v5y5f243q" path="res://scenes/scene_01.gd" id="1_eoesi"]
+[ext_resource type="Texture2D" uid="uid://c4ijksmwdysys" path="res://assets/sprites/reunion_diurna_transparent_sky_brown-export.png" id="2_eoesi"]
+[ext_resource type="AudioStream" uid="uid://ch1525u4mclfx" path="res://audios/1 DIA DE ASILO 4416.wav" id="3_c1mrl"]
+
+[sub_resource type="Gradient" id="Gradient_wmtuh"]
+offsets = PackedFloat32Array(0)
+colors = PackedColorArray(0.117647, 0.14902, 0.12549, 1)
+
+[sub_resource type="GradientTexture1D" id="GradientTexture1D_c1mrl"]
+gradient = SubResource("Gradient_wmtuh")
+
+[node name="Scene01" type="Node2D"]
+script = ExtResource("1_eoesi")
+record_mode = false
+
+[node name="Logo" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(487, 1018)
+scale = Vector2(30, 30)
+texture = ExtResource("2_eoesi")
+
+[node name="AudioCanción" type="AudioStreamPlayer" parent="."]
+stream = ExtResource("3_c1mrl")
+
+[node name="Background" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(539.5, 986.125)
+scale = Vector2(5.30859, 2105.75)
+texture = SubResource("GradientTexture1D_c1mrl")
